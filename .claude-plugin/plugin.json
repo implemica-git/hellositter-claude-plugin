@@ -8,6 +8,8 @@
     "url": "https://hellositter.com/"
   },
   "homepage": "https://hellositter.com/",
+  "repository": "https://github.com/implemica-git/hellositter-claude-plugin",
+  "documentationUrl": "https://github.com/implemica-git/hellositter-claude-plugin#readme",
   "supportUrl": "https://hellositter.com/contact/",
   "privacyPolicyUrl": "https://hellositter.com/legal/",
   "termsOfServiceUrl": "https://hellositter.com/legal/",
