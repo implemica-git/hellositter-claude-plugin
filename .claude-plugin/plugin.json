@@ -1,0 +1,13 @@
+{
+  "name": "hello-sitter",
+  "displayName": "Hello Sitter",
+  "version": "1.0.0",
+  "description": "Find vetted babysitters with Hello Sitter in supported ZIP codes across New York, New Jersey, New Orleans, Miami, the Hamptons, Aspen and more. Compare profiles, availability and booking prices.",
+  "author": { "name": "Implemica", "url": "https://implemica.com/" },
+  "homepage": "https://hellositter.com/",
+  "supportUrl": "https://hellositter.com/contact/",
+  "privacyPolicyUrl": "https://hellositter.com/legal/",
+  "termsOfServiceUrl": "https://hellositter.com/legal/",
+  "icon": "./assets/logo.png",
+  "keywords": ["babysitter", "babysitters", "babysitting", "childcare", "child care", "sitter search", "last-minute childcare", "date-night sitter", "newborn care specialist", "New York", "Brooklyn", "New Jersey", "Hamptons", "New Orleans", "Miami", "West Palm Beach", "South Florida", "Aspen"]
+}

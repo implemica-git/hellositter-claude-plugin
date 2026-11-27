@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hello-sitter": {
+      "type": "http",
+      "url": "https://live.hellositter.com/hscs/claude/mcp"
+    }
+  }
+}
